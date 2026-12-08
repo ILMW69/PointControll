@@ -10,11 +10,11 @@
 
             if (points >= 50)
             {
-                Console.WriteLine("Tulmus: arvestatud");
+                Console.WriteLine("Tulmus: arvestatud.");
             }
             else
             {
-                Console.WriteLine("Tulemus: harjuta veel");
+                Console.WriteLine("Tulemus: harjuta veel.");
             }
         }
     }
